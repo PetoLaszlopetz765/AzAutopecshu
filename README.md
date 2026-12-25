@@ -48,3 +48,7 @@ elérhetőségek, tájékoztató és árak érvényességét közzététel előt
 ## Licenc
 
 A projekt forráskódjának licencét a szülőmappában lévő `LICENSE` tartalmazza.
+
+## Előzmények
+
+A vállalkozás oldalának korábbi változatai: `HungaryBikers` (2022) és `AZMenu` (2022–2023).
